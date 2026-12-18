@@ -4,6 +4,25 @@ All notable changes to this module are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the module uses
 [semantic versioning](https://semver.org/).
 
+## [1.3.0] - 2026-12-15
+
+### Added
+
+- New settings page: module header with state tiles (consent categories, policy link per language, layout), Window,
+  Categories and Look and behaviour tabs, and a save bar that counts changed fields.
+- Up to ten consent categories: the necessary one and up to nine optional ones in a list that is added to, moved and
+  removed; each optional category has an id the shop scripts check with `M4PCookies.has()`.
+- Three layouts: a window in the centre, a bar at the bottom, or a window in a bottom corner. The corner and the
+  distances of the corner window are set per screen width on a sketch of the page, with the widths of M4P Core. The bar and the corner window leave the page usable and open the categories with "Customise".
+- The policy link leads to a chosen CMS page in the visitor's language, or to an own address per language that may be
+  a path from the shop address.
+
+### Changed
+
+- `upgrade/upgrade-1.3.0.php` moves the analytics and marketing categories into the list with the ids `analytics` and
+  `marketing`, points the policy link at the CMS page of the address used so far (or keeps that address for every
+  language) and keeps the window in the centre.
+
 ## [1.2.0] - 2026-11-25
 
 ### Added

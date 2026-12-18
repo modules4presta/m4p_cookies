@@ -47,34 +47,39 @@
         );
     }
 
+    // 'prefs' shows the categories in a modal window; 'banner' is the short message of the bar and the corner window.
     function setView(root, name) {
         var views = root.querySelectorAll('[data-m4p-cookies-view]');
         for (var i = 0; i < views.length; i++) {
             views[i].hidden = views[i].getAttribute('data-m4p-cookies-view') !== name;
         }
-        if (name === 'prefs') {
-            root.classList.add('m4p-cookies--modal');
-            var backdrop = root.querySelector('.m4p-cookies__backdrop');
-            if (backdrop) { backdrop.hidden = false; }
-            document.body.classList.add('m4p-cookies-no-scroll');
+        var modal = name === 'prefs';
+        root.classList.toggle('m4p-cookies--modal', modal);
+        if (modal) {
+            root.setAttribute('aria-modal', 'true');
         } else {
-            root.classList.remove('m4p-cookies--modal');
-            var bd = root.querySelector('.m4p-cookies__backdrop');
-            if (bd) { bd.hidden = true; }
-            document.body.classList.remove('m4p-cookies-no-scroll');
+            root.removeAttribute('aria-modal');
         }
+        var backdrop = root.querySelector('.m4p-cookies__backdrop');
+        if (backdrop) { backdrop.hidden = !modal; }
+        document.body.classList.toggle('m4p-cookies-no-scroll', modal && !root.hidden);
+    }
+
+    function startView(root) {
+        return root.getAttribute('data-layout') === 'modal' ? 'prefs' : 'banner';
     }
 
     var FOCUSABLE = 'a[href], button:not([disabled]), input:not([disabled]), [tabindex]:not([tabindex="-1"])';
     var returnFocus = null;
 
     function isModal(root) {
-        return root.getAttribute('aria-modal') === 'true';
+        return root.classList.contains('m4p-cookies--modal');
     }
 
     function showBanner(root) {
         root.hidden = false;
         if (isModal(root)) {
+            document.body.classList.add('m4p-cookies-no-scroll');
             returnFocus = document.activeElement;
         }
         requestAnimationFrame(function () {
@@ -193,6 +198,7 @@
             switch (action) {
                 case 'customize':
                     setView(root, 'prefs');
+                    (root.querySelector('[role="document"]') || root).focus({ preventScroll: true });
                     break;
 
                 case 'accept-all':
@@ -209,19 +215,14 @@
                     save(root, days, collectCategories(root));
                     break;
 
-                case 'close':
-                    if (window.M4PCookies.consent) {
-                        hideBanner(root);
-                    } else {
-                        setView(root, 'banner');
-                    }
-                    break;
             }
         });
 
         // Escape counts as rejecting the optional categories, the same as the reject button.
         document.addEventListener('keydown', function (event) {
             if (root.hidden || !root.classList.contains('m4p-cookies--visible')) { return; }
+            // The bar and the corner window leave the page usable: Escape counts there only from inside the window.
+            if (!isModal(root) && !root.contains(document.activeElement)) { return; }
             if (event.key === 'Escape') {
                 event.preventDefault();
                 applyChoice(root, 'none');
@@ -252,7 +253,7 @@
         }
 
         syncCheckboxes(root, null);
-        setView(root, 'banner');
+        setView(root, startView(root));
         showBanner(root);
     }
 
