@@ -14,53 +14,9 @@
         <source>Uninstall the module? Its settings will be deleted.</source>
         <target>Uninstall the module? Its settings will be deleted.</target>
       </trans-unit>
-      <trans-unit id="7f455ff90381c487cf111cab89968a02">
-        <source>The policy address must be a full http:// or https:// address.</source>
-        <target>The policy address must be a full http:// or https:// address.</target>
-      </trans-unit>
       <trans-unit id="9a7e58ee13cb727cb7c4acc68f4cafe5">
         <source>Settings saved.</source>
         <target>Settings saved.</target>
-      </trans-unit>
-      <trans-unit id="de62775a71fc2bf7a13d7530ae24a7ed">
-        <source>General settings</source>
-        <target>General settings</target>
-      </trans-unit>
-      <trans-unit id="6020acb1ca244d428ff47a64c62244af">
-        <source>Policy address</source>
-        <target>Policy address</target>
-      </trans-unit>
-      <trans-unit id="966707fa1af5f8c33362878162e43274">
-        <source>Full address of the privacy or cookie policy page. Leave it empty to hide the link.</source>
-        <target>Full address of the privacy or cookie policy page. Leave it empty to hide the link.</target>
-      </trans-unit>
-      <trans-unit id="91269ed6a7fee4f5f6972f69a339128c">
-        <source>Consent valid for (days)</source>
-        <target>Consent valid for (days)</target>
-      </trans-unit>
-      <trans-unit id="316214f5e47f13ce34a7bb48b62aeefd">
-        <source>Banner position</source>
-        <target>Banner position</target>
-      </trans-unit>
-      <trans-unit id="2ad9d63b69c4a10a5cc9cad923133bc4">
-        <source>Bottom</source>
-        <target>Bottom</target>
-      </trans-unit>
-      <trans-unit id="a4ffdcf0dc1f31b9acaf295d75b51d00">
-        <source>Top</source>
-        <target>Top</target>
-      </trans-unit>
-      <trans-unit id="6682f998476937ad97d42f259a4cf3a8">
-        <source>Show the "Analytics" category</source>
-        <target>Show the "Analytics" category</target>
-      </trans-unit>
-      <trans-unit id="acd3071576c47005193392d73abed6cb">
-        <source>Show the "Marketing" category</source>
-        <target>Show the "Marketing" category</target>
-      </trans-unit>
-      <trans-unit id="e077b0b762b1d2da171a5ca072ade749">
-        <source>Banner texts</source>
-        <target>Banner texts</target>
       </trans-unit>
       <trans-unit id="b78a3223503896721cca1303f776159b">
         <source>Title</source>
@@ -70,53 +26,385 @@
         <source>Text</source>
         <target>Text</target>
       </trans-unit>
-      <trans-unit id="3a21ad4595f0ea3226e9873c62f5c9bc">
-        <source>Button: accept all</source>
-        <target>Button: accept all</target>
+      <trans-unit id="8e8ba6587c2b411324cabda1c0a8291d">
+        <source>Enter the policy address as a full http:// or https:// address or as a path from the shop address, e.g. /content/6-cookies.</source>
+        <target>Enter the policy address as a full http:// or https:// address or as a path from the shop address, e.g. /content/6-cookies.</target>
       </trans-unit>
-      <trans-unit id="5d39fdb19b402b7792ab323d719a1685">
-        <source>Button: reject optional</source>
-        <target>Button: reject optional</target>
+      <trans-unit id="524237e93c58b7d0c4789bd4c26e5b7a">
+        <source>A cookie consent window with consent per category and a link to the policy.</source>
+        <target>A cookie consent window with consent per category and a link to the policy.</target>
       </trans-unit>
-      <trans-unit id="6ac30032a1c94cd1e29c93930bea6c13">
-        <source>Button: customise</source>
-        <target>Button: customise</target>
+      <trans-unit id="00d23a76e43b46dae9ec7aa9dcbebb32">
+        <source>Enabled</source>
+        <target>Enabled</target>
       </trans-unit>
-      <trans-unit id="24e632525989dad878a08214be439623">
-        <source>Button: save the choice</source>
-        <target>Button: save the choice</target>
+      <trans-unit id="b9f5c797ebbf55adccdd8539a65a0241">
+        <source>Disabled</source>
+        <target>Disabled</target>
       </trans-unit>
-      <trans-unit id="22d1da98f6655eb84a525895500dc849">
-        <source>Policy link label</source>
-        <target>Policy link label</target>
+      <trans-unit id="5b6cf869265c13af8566f192b4ab3d2a">
+        <source>Documentation</source>
+        <target>Documentation</target>
       </trans-unit>
-      <trans-unit id="526c797f7d5c35a1224ca0e10a996736">
-        <source>Cookie categories</source>
-        <target>Cookie categories</target>
+      <trans-unit id="c112bb3542e98308d12d5ecb10a67abc">
+        <source>Changes</source>
+        <target>Changes</target>
       </trans-unit>
-      <trans-unit id="a80e7d19cd0c38d2196a762741be9e36">
-        <source>Necessary – name</source>
-        <target>Necessary – name</target>
+      <trans-unit id="6a26f548831e6a8c26bfbbd9f6ec61e0">
+        <source>Help</source>
+        <target>Help</target>
       </trans-unit>
-      <trans-unit id="69832fef5d4acb25e114a3563c184bc5">
-        <source>Necessary – description</source>
-        <target>Necessary – description</target>
+      <trans-unit id="c89686a387d2b12b3c729ce35a0bcb5b">
+        <source>Window</source>
+        <target>Window</target>
       </trans-unit>
-      <trans-unit id="dc071e8c340e8d61a3ec09b3119bf80f">
-        <source>Analytics – name</source>
-        <target>Analytics – name</target>
+      <trans-unit id="80baad29c062b8842012c02f40edf450">
+        <source>Policy link</source>
+        <target>Policy link</target>
       </trans-unit>
-      <trans-unit id="174627acdd8ac064eb5bd4c02f5253b5">
-        <source>Analytics – description</source>
-        <target>Analytics – description</target>
+      <trans-unit id="edff74a7f985c3621f33bd0f3278b2c5">
+        <source>The link stands at the end of the text and opens in a new tab.</source>
+        <target>The link stands at the end of the text and opens in a new tab.</target>
       </trans-unit>
-      <trans-unit id="6d47223baba9d185b90e22a3679a9a36">
-        <source>Marketing – name</source>
-        <target>Marketing – name</target>
+      <trans-unit id="63a11faa3a692d4e00fa8e03bbe8a0d6">
+        <source>Link text</source>
+        <target>Link text</target>
       </trans-unit>
-      <trans-unit id="92a1e57bbf372cc7d5035a2f948406b9">
-        <source>Marketing – description</source>
-        <target>Marketing – description</target>
+      <trans-unit id="a3c722abc0df86cd5cef4e705bc611e1">
+        <source>A full address or a path from the shop address, e.g. /content/6-cookies. Empty: no link.</source>
+        <target>A full address or a path from the shop address, e.g. /content/6-cookies. Empty: no link.</target>
+      </trans-unit>
+      <trans-unit id="5b3ec15499a125805b5bbf8e4afcec8c">
+        <source>Buttons</source>
+        <target>Buttons</target>
+      </trans-unit>
+      <trans-unit id="3d0238bf1643e39636b1f5040af3bf6f">
+        <source>Accept all</source>
+        <target>Accept all</target>
+      </trans-unit>
+      <trans-unit id="4b2c7498c1688f86f9207b731c5d0cf2">
+        <source>Reject optional</source>
+        <target>Reject optional</target>
+      </trans-unit>
+      <trans-unit id="4a97522b133a99fe2ce447f92b680078">
+        <source>Save the choice</source>
+        <target>Save the choice</target>
+      </trans-unit>
+      <trans-unit id="07fce9628c3f8ef8de71a2bf4eee4b6c">
+        <source>Customise</source>
+        <target>Customise</target>
+      </trans-unit>
+      <trans-unit id="af1b98adf7f686b84cd0b443e022b7a0">
+        <source>Categories</source>
+        <target>Categories</target>
+      </trans-unit>
+      <trans-unit id="5bd00e474b7ae27b8fa2e5cb77bb66f8">
+        <source>Necessary</source>
+        <target>Necessary</target>
+      </trans-unit>
+      <trans-unit id="49ee3087348e8d44e1feda1917443987">
+        <source>Name</source>
+        <target>Name</target>
+      </trans-unit>
+      <trans-unit id="b5a7adde1af5c87d7fd797b6245c2a39">
+        <source>Description</source>
+        <target>Description</target>
+      </trans-unit>
+      <trans-unit id="1bbdf136f897ea2075a786bd05152095">
+        <source>Consent</source>
+        <target>Consent</target>
+      </trans-unit>
+      <trans-unit id="44fdec47036f482b68b748f9d786801b">
+        <source>days</source>
+        <target>days</target>
+      </trans-unit>
+      <trans-unit id="fc41f9ec0ec3d3839a40624c65497158">
+        <source>Consent valid for</source>
+        <target>Consent valid for</target>
+      </trans-unit>
+      <trans-unit id="1749cec08fa87b150661c3e7205c113b">
+        <source>After this time the window asks again.</source>
+        <target>After this time the window asks again.</target>
+      </trans-unit>
+      <trans-unit id="47ce62915ed55c7b8da0539e747b84a7">
+        <source>Module state</source>
+        <target>Module state</target>
+      </trans-unit>
+      <trans-unit id="f4f70727dc34561dfde1a3c529b6205c">
+        <source>Settings</source>
+        <target>Settings</target>
+      </trans-unit>
+      <trans-unit id="2e44a5afa5ff6afd4479bc765f034763">
+        <source>Changed fields: %count%</source>
+        <target>Changed fields: %count%</target>
+      </trans-unit>
+      <trans-unit id="eedf6b8bfc83284c3294ec4b38188e8a">
+        <source>Saving…</source>
+        <target>Saving…</target>
+      </trans-unit>
+      <trans-unit id="98313f623bb6f464b9a154eca0b99bf3">
+        <source>Discard changes</source>
+        <target>Discard changes</target>
+      </trans-unit>
+      <trans-unit id="daa6b483e9f6ca081ec7e0b4a352f9e9">
+        <source>Save changes</source>
+        <target>Save changes</target>
+      </trans-unit>
+      <trans-unit id="4c41e0bd957698b58100a5c687d757d9">
+        <source>Select all</source>
+        <target>Select all</target>
+      </trans-unit>
+      <trans-unit id="42ffc0d055dd635b2658500500851838">
+        <source>Selected %checked% of %total%</source>
+        <target>Selected %checked% of %total%</target>
+      </trans-unit>
+      <trans-unit id="b5575ccbb46aebc720b22100e45be3f1">
+        <source>Field language</source>
+        <target>Field language</target>
+      </trans-unit>
+      <trans-unit id="c18403eaa3188813f628bb7c917f03e8">
+        <source>Filled in</source>
+        <target>Filled in</target>
+      </trans-unit>
+      <trans-unit id="ce2c8aed9c2fa0cfbed56cbda4d8bf07">
+        <source>Empty</source>
+        <target>Empty</target>
+      </trans-unit>
+      <trans-unit id="aaa64ffb7fd7fac45a954fbe05f82a97">
+        <source>Empty languages: %count%</source>
+        <target>Empty languages: %count%</target>
+      </trans-unit>
+      <trans-unit id="93cba07454f06a4a960172bbd6e2a435">
+        <source>Yes</source>
+        <target>Yes</target>
+      </trans-unit>
+      <trans-unit id="bafd7322c6e97d25b6299b5d6fe8920b">
+        <source>No</source>
+        <target>No</target>
+      </trans-unit>
+      <trans-unit id="83cb5b4f508d836f2b84b9e856a4f487">
+        <source>Version %version% available</source>
+        <target>Version %version% available</target>
+      </trans-unit>
+      <trans-unit id="092671d6fbcfa9171424fcc805c6ac4a">
+        <source>Up to date</source>
+        <target>Up to date</target>
+      </trans-unit>
+      <trans-unit id="0d86333ae2b21542e7f43adba70744af">
+        <source>Updates: not checked</source>
+        <target>Updates: not checked</target>
+      </trans-unit>
+      <trans-unit id="a82be0f551b8708bc08eb33cd9ded0cf">
+        <source>Information</source>
+        <target>Information</target>
+      </trans-unit>
+      <trans-unit id="5d5b78699e57104f2fa03bbdf7b9197b">
+        <source>Set</source>
+        <target>Set</target>
+      </trans-unit>
+      <trans-unit id="2aee0be2678ee90fd327cc186826438e">
+        <source>Missing</source>
+        <target>Missing</target>
+      </trans-unit>
+      <trans-unit id="79d2cd16a384118a75a9d10639856b5a">
+        <source>Languages: %languages%</source>
+        <target>Languages: %languages%</target>
+      </trans-unit>
+      <trans-unit id="5999b8900bb8b90cfa1af137d355ff14">
+        <source>Fine</source>
+        <target>Fine</target>
+      </trans-unit>
+      <trans-unit id="3b90941d7596c35932f19356a31fcf37">
+        <source>The window has no link to the policy</source>
+        <target>The window has no link to the policy</target>
+      </trans-unit>
+      <trans-unit id="4c2a8fe7eaf24721cc7a9f0175115bd4">
+        <source>Message</source>
+        <target>Message</target>
+      </trans-unit>
+      <trans-unit id="68e9390ea31705b41237e3509d31af2c">
+        <source>Every category needs an id for the scripts, e.g. preferences.</source>
+        <target>Every category needs an id for the scripts, e.g. preferences.</target>
+      </trans-unit>
+      <trans-unit id="db07cf976ec24279bbc467ec64b968de">
+        <source>The category id "%id%" is used twice. Each category needs its own id.</source>
+        <target>The category id "%id%" is used twice. Each category needs its own id.</target>
+      </trans-unit>
+      <trans-unit id="c5fc75150706b665fd444160a62d538d">
+        <source>Look and behaviour</source>
+        <target>Look and behaviour</target>
+      </trans-unit>
+      <trans-unit id="3b409b2026554c34b4e46af5cf076cf2">
+        <source>Own address</source>
+        <target>Own address</target>
+      </trans-unit>
+      <trans-unit id="195e02bad5d2351068f62836125e727f">
+        <source>Policy page</source>
+        <target>Policy page</target>
+      </trans-unit>
+      <trans-unit id="c545757d38e2473130ba07ee4a9244f4">
+        <source>A page from Design &gt; Pages; the link leads to it in the language of the visitor.</source>
+        <target>A page from Design &gt; Pages; the link leads to it in the language of the visitor.</target>
+      </trans-unit>
+      <trans-unit id="6c3396614be075c0e257bee83cd2d4a1">
+        <source>Shown on the bar and in the corner window; it opens the list of categories.</source>
+        <target>Shown on the bar and in the corner window; it opens the list of categories.</target>
+      </trans-unit>
+      <trans-unit id="f3708e6400a98d3905bc8572e32182be">
+        <source>Category %number%</source>
+        <target>Category %number%</target>
+      </trans-unit>
+      <trans-unit id="a0d798e3f710f16e668e5d5f51aa379e">
+        <source>Id for the scripts</source>
+        <target>Id for the scripts</target>
+      </trans-unit>
+      <trans-unit id="ff7a38040492b32cbb459080b619f588">
+        <source>The shop scripts check the consent by this id, e.g. analytics, marketing, preferences. Small letters, digits and underscores.</source>
+        <target>The shop scripts check the consent by this id, e.g. analytics, marketing, preferences. Small letters, digits and underscores.</target>
+      </trans-unit>
+      <trans-unit id="84f89010ae0637a60f85df2267d30420">
+        <source>Always first and always on; the visitor cannot switch them off.</source>
+        <target>Always first and always on; the visitor cannot switch them off.</target>
+      </trans-unit>
+      <trans-unit id="24c5bb347e261759dbbb47fdbeb7d41e">
+        <source>Optional categories</source>
+        <target>Optional categories</target>
+      </trans-unit>
+      <trans-unit id="5936be4f72ccd011b45cd6bf810628c3">
+        <source>The visitor switches each of them on or off. Up to ten categories with the necessary one.</source>
+        <target>The visitor switches each of them on or off. Up to ten categories with the necessary one.</target>
+      </trans-unit>
+      <trans-unit id="d8e3e325b5a7e203071b8104f70a44eb">
+        <source>Optional categories: %count% of %total%</source>
+        <target>Optional categories: %count% of %total%</target>
+      </trans-unit>
+      <trans-unit id="abd23ceebb3203d9dace4ad8102853c4">
+        <source>Add a category</source>
+        <target>Add a category</target>
+      </trans-unit>
+      <trans-unit id="809374e4dce969a8bc4a69a36ac4ff9c">
+        <source>Remove the category</source>
+        <target>Remove the category</target>
+      </trans-unit>
+      <trans-unit id="bfea066fcd4a2580937f9343859a1450">
+        <source>No name – the category is left out</source>
+        <target>No name – the category is left out</target>
+      </trans-unit>
+      <trans-unit id="76ef6e439ec04f41da2ba33262ca9574">
+        <source>No optional categories. The window asks for the necessary cookies only.</source>
+        <target>No optional categories. The window asks for the necessary cookies only.</target>
+      </trans-unit>
+      <trans-unit id="f77af7695f71323808f9b6e2795cde86">
+        <source>Move up</source>
+        <target>Move up</target>
+      </trans-unit>
+      <trans-unit id="dd9f0c7e1bb3b749bd423e3544b4a8e3">
+        <source>Move down</source>
+        <target>Move down</target>
+      </trans-unit>
+      <trans-unit id="820dbd2b8f606aff866c0bbfb6b737c1">
+        <source>Changed</source>
+        <target>Changed</target>
+      </trans-unit>
+      <trans-unit id="19e4e34100be5ce7adeb680e1bf8fdd2">
+        <source>Look of the window</source>
+        <target>Look of the window</target>
+      </trans-unit>
+      <trans-unit id="ebd9bec4d70abc789d439c1f136b0538">
+        <source>Layout</source>
+        <target>Layout</target>
+      </trans-unit>
+      <trans-unit id="a0c3270021ae02d91744ec5424a2fd25">
+        <source>In the centre the window shows the categories at once and covers the page. The bar and the corner window show the message with the buttons and leave the page usable; "Customise" opens the categories.</source>
+        <target>In the centre the window shows the categories at once and covers the page. The bar and the corner window show the message with the buttons and leave the page usable; "Customise" opens the categories.</target>
+      </trans-unit>
+      <trans-unit id="43c0bc81c410eafbbc82b7208fbe856e">
+        <source>Window in the centre</source>
+        <target>Window in the centre</target>
+      </trans-unit>
+      <trans-unit id="a780daea8e59e0a16a5bd25e52816b72">
+        <source>Bar at the bottom</source>
+        <target>Bar at the bottom</target>
+      </trans-unit>
+      <trans-unit id="37f3cae0a2649576f4eb01119b7c9844">
+        <source>Window in a corner</source>
+        <target>Window in a corner</target>
+      </trans-unit>
+      <trans-unit id="45671f70ac97ff86643523f29eb4d3b9">
+        <source>Corner</source>
+        <target>Corner</target>
+      </trans-unit>
+      <trans-unit id="b67554192c50f4f6a4c1bd4797f6c3f8">
+        <source>Bottom left</source>
+        <target>Bottom left</target>
+      </trans-unit>
+      <trans-unit id="5968e3c37145f57587afcba727d2b120">
+        <source>Bottom right</source>
+        <target>Bottom right</target>
+      </trans-unit>
+      <trans-unit id="f2c301622182cc5cde19bb08942f7754">
+        <source>Consent categories</source>
+        <target>Consent categories</target>
+      </trans-unit>
+      <trans-unit id="fdba4746e8ed1ba8694393b0be6848c3">
+        <source>of %total%</source>
+        <target>of %total%</target>
+      </trans-unit>
+      <trans-unit id="f482528281691dd551562a28b3a034e8">
+        <source>Consent valid for %days% days</source>
+        <target>Consent valid for %days% days</target>
+      </trans-unit>
+      <trans-unit id="ca1b21e3075e11da495cd818e6796d05">
+        <source>Place of the corner window</source>
+        <target>Place of the corner window</target>
+      </trans-unit>
+      <trans-unit id="597b56e53847cd6a4712ac183f61fa68">
+        <source>Cookies</source>
+        <target>Cookies</target>
+      </trans-unit>
+      <trans-unit id="181900dad960beccb34f53c4e0ff4647">
+        <source>Computer</source>
+        <target>Computer</target>
+      </trans-unit>
+      <trans-unit id="a4ffdcf0dc1f31b9acaf295d75b51d00">
+        <source>Top</source>
+        <target>Top</target>
+      </trans-unit>
+      <trans-unit id="92b09c7c48c520c3c55e497875da437c">
+        <source>Right</source>
+        <target>Right</target>
+      </trans-unit>
+      <trans-unit id="2ad9d63b69c4a10a5cc9cad923133bc4">
+        <source>Bottom</source>
+        <target>Bottom</target>
+      </trans-unit>
+      <trans-unit id="945d5e233cf7d6240f6b783b36a374ff">
+        <source>Left</source>
+        <target>Left</target>
+      </trans-unit>
+      <trans-unit id="c5f576655d00fc5c5474804df89581cc">
+        <source>From %width% px – a width of M4P Core</source>
+        <target>From %width% px – a width of M4P Core</target>
+      </trans-unit>
+      <trans-unit id="bcaafe465da3f4d81db979ebcc35d681">
+        <source>From %width% px</source>
+        <target>From %width% px</target>
+      </trans-unit>
+      <trans-unit id="223ed413b46a89cf31e9cb3305ec578e">
+        <source>Each width applies from its starting width up to the next one. The contact button usually stands in the right corner.</source>
+        <target>Each width applies from its starting width up to the next one. The contact button usually stands in the right corner.</target>
+      </trans-unit>
+      <trans-unit id="76475fabafa18ef69940e7a020024fc9">
+        <source>Change the widths in M4P Core</source>
+        <target>Change the widths in M4P Core</target>
+      </trans-unit>
+      <trans-unit id="bcc254b55c4a1babdf1dcb82c207506b">
+        <source>Phone</source>
+        <target>Phone</target>
+      </trans-unit>
+      <trans-unit id="36384a9ea3ec791e6bd4ab6b36f2ff2a">
+        <source>Tablet</source>
+        <target>Tablet</target>
       </trans-unit>
     </body>
   </file>

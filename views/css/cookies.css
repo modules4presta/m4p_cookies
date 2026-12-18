@@ -23,8 +23,6 @@
 
 .m4p-cookies {
     position: fixed;
-    left: 0;
-    right: 0;
     z-index: 9999;
     font-family: inherit;
     font-size: 14px;
@@ -33,12 +31,9 @@
     pointer-events: none;
 }
 
-.m4p-cookies--bottom { bottom: 0; }
-.m4p-cookies--top    { top: 0; }
-
 .m4p-cookies__backdrop {
     position: fixed;
-    top: 0; left: 0; right: 0; bottom: 0;
+    inset: 0;
     background: rgba(65, 65, 65, 0.55);
     opacity: 0;
     transition: opacity 250ms ease;
@@ -48,84 +43,68 @@
 
 .m4p-cookies__window {
     position: relative;
+    display: grid;
+    gap: 10px;
     pointer-events: auto;
     background: var(--m4p-cookies-surface);
-    box-shadow: 0 -4px 24px rgba(0, 0, 0, 0.12);
-    width: 100%;
+    opacity: 0;
+    transform: var(--m4p-cookies-from, none);
+    transition: transform 260ms cubic-bezier(0.16, 1, 0.3, 1), opacity 200ms ease;
+}
+.m4p-cookies__window:focus { outline: 0; }
+.m4p-cookies--visible .m4p-cookies__window { opacity: 1; transform: var(--m4p-cookies-to, none); }
+
+/* Bar at the bottom: the message on the left, the buttons on the right. */
+.m4p-cookies--bar { left: 0; right: 0; bottom: 0; --m4p-cookies-from: translateY(100%); }
+.m4p-cookies--bar:not(.m4p-cookies--modal) .m4p-cookies__window {
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 32px;
+    align-items: center;
     padding: 20px 32px;
     border-top: 3px solid var(--m4p-cookies-primary);
-    transform: translateY(100%);
-    transition: transform 260ms cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: 0 -4px 24px rgba(0, 0, 0, 0.12);
 }
+.m4p-cookies--bar:not(.m4p-cookies--modal) .m4p-cookies__title,
+.m4p-cookies--bar:not(.m4p-cookies--modal) .m4p-cookies__text { grid-column: 1; }
+.m4p-cookies--bar:not(.m4p-cookies--modal) .m4p-cookies__actions { grid-column: 2; grid-row: 1 / span 2; }
 
-.m4p-cookies--top .m4p-cookies__window {
-    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.12);
-    border-top: none;
-    border-bottom: 3px solid var(--m4p-cookies-primary);
-    transform: translateY(-100%);
+/* Window in a corner; the corner and the distances per screen width follow this stylesheet, from the module settings. */
+.m4p-cookies--popup { --m4p-cookies-from: translateY(16px); bottom: 24px; left: 24px; width: min(400px, calc(100% - 48px)); }
+.m4p-cookies--popup:not(.m4p-cookies--modal) .m4p-cookies__window {
+    padding: 20px;
+    border: 1px solid var(--m4p-cookies-subtle);
+    border-radius: var(--r-lg, 10px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
 }
+.m4p-cookies--popup:not(.m4p-cookies--modal) .m4p-cookies__actions { justify-content: stretch; }
+.m4p-cookies--popup:not(.m4p-cookies--modal) .m4p-cookies__btn { flex: 1 1 auto; }
 
-.m4p-cookies--visible .m4p-cookies__window {
-    transform: translateY(0);
-}
-
-.m4p-cookies__view--banner {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 32px;
-    flex-wrap: wrap;
-    width: 100%;
-}
-.m4p-cookies__view--banner .m4p-cookies__body {
-    flex: 1 1 420px;
-    margin-bottom: 0;
-    min-width: 0;
-}
-.m4p-cookies__view--banner .m4p-cookies__actions {
-    flex: 0 0 auto;
-    justify-content: flex-end;
-}
-
+/* The categories, in every layout a window in the centre. */
+.m4p-cookies--modal { --m4p-cookies-from: translate(-50%, calc(-50% + 20px)); --m4p-cookies-to: translate(-50%, -50%); }
 .m4p-cookies--modal .m4p-cookies__window {
-    max-width: 720px;
-    width: calc(100% - 32px);
-    margin: auto;
     position: fixed;
     top: 50%;
     left: 50%;
-    transform: translate(-50%, calc(-50% + 20px));
-    border-top: none;
-    border-bottom: none;
-    border: 1px solid var(--m4p-cookies-subtle);
-    border-radius: var(--r-lg, 10px);
+    gap: 14px;
+    width: calc(100% - 32px);
+    max-width: 720px;
     max-height: 88vh;
     overflow-y: auto;
     padding: 28px 32px;
+    border: 1px solid var(--m4p-cookies-subtle);
+    border-radius: var(--r-lg, 10px);
     box-shadow: 0 16px 48px rgba(0, 0, 0, 0.32);
 }
-.m4p-cookies--modal.m4p-cookies--visible .m4p-cookies__window {
-    transform: translate(-50%, -50%);
-}
-
 
 .m4p-cookies__title {
     display: flex;
     align-items: center;
     gap: 10px;
-    margin: 0 0 10px;
+    margin: 0;
     font-size: 1.125rem;
     font-weight: 700;
     color: var(--m4p-cookies-text);
     line-height: 1.3;
-}
-
-.m4p-cookies__icon {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    color: var(--m4p-cookies-primary);
-    flex-shrink: 0;
 }
 
 .m4p-cookies__text {
@@ -146,13 +125,10 @@
     text-decoration: none;
 }
 
-.m4p-cookies__body {
-    margin-bottom: 20px;
-}
-
 
 .m4p-cookies__actions {
     display: flex;
+    margin-top: 6px;
     flex-wrap: wrap;
     gap: 10px;
     justify-content: flex-end;
@@ -231,8 +207,11 @@
     display: flex;
     flex-direction: column;
     gap: 12px;
-    margin-top: 4px;
+    margin: 4px 0 0;
+    padding: 0;
+    list-style: none;
 }
+.m4p-cookies__categories[hidden] { display: none; }
 
 .m4p-cookies__category {
     padding: 16px 18px;
@@ -251,7 +230,10 @@
     align-items: center;
     justify-content: space-between;
     gap: 12px;
+    margin: 0;
+    cursor: pointer;
 }
+.m4p-cookies__category-text { display: grid; gap: 6px; min-width: 0; }
 
 .m4p-cookies__category-title {
     font-weight: 700;
@@ -260,7 +242,7 @@
 }
 
 .m4p-cookies__category-desc {
-    margin: 8px 0 0;
+    margin: 0;
     color: var(--m4p-cookies-muted);
     font-size: 13px;
     line-height: 1.5;
@@ -328,14 +310,16 @@ body.m4p-cookies-no-scroll {
 
 
 @media (max-width: 768px) {
-    .m4p-cookies__window {
+    .m4p-cookies--bar:not(.m4p-cookies--modal) .m4p-cookies__window {
+        grid-template-columns: minmax(0, 1fr);
         padding: 20px 18px;
-        max-width: 100%;
     }
+    .m4p-cookies--bar:not(.m4p-cookies--modal) .m4p-cookies__actions { grid-column: 1; grid-row: auto; }
 
     .m4p-cookies--modal .m4p-cookies__window {
         width: calc(100% - 24px);
         max-height: 92vh;
+        padding: 20px 18px;
     }
 
     .m4p-cookies__actions {

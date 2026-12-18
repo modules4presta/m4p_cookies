@@ -31,6 +31,8 @@ bundle that waits for the first interaction.
 
 - **Three categories** – necessary (always on), analytics and marketing; either optional category can be hidden
 - **Texts per language** – title, text, buttons, category names and descriptions, the policy link label
+- **Up to ten categories** – the necessary one and up to nine optional ones, each with an id for the shop scripts
+- **Three layouts** – a window in the centre, a bar at the bottom or a window in the left or right corner
 - **Reopen from anywhere** – a link to `#cookies-settings` or any element with `data-m4p-cookies-open` opens the panel
 - **Consent API** – the `m4p_cookies_consent` cookie, the `m4pCookiesConsent` event and `window.M4PCookies`
 - **Light** – one small script with `defer`, no library, no requests to third parties
@@ -70,13 +72,16 @@ written only for the missing ones.
 
 | Setting | Description |
 |---|---|
-| **Policy address** | Full `http://` or `https://` address of the policy page. Empty hides the link. |
-| **Consent valid for (days)** | 365 by default. After that the banner asks again. |
-| **Banner position** | Bottom (default) or top of the screen. |
-| **Show the "Analytics" category** | On by default. Off when the shop runs no analytics. |
-| **Show the "Marketing" category** | On by default. Off when the shop runs no advertising tags. |
-| **Banner texts** | Title, text, the four buttons and the policy link label, per language. |
-| **Cookie categories** | Name and description of each category, per language. |
+| **Window: message** | Title and text, per language. |
+| **Window: policy link** | Link text, per language, and the policy page: a CMS page from **Design > Pages** (the link leads to it in the visitor's language) or an own address per language – a full `http://` or `https://` address or a path from the shop address, e.g. `/content/6-cookies`; an empty own address hides the link. |
+| **Window: buttons** | Accept all, reject optional, save the choice, customise, per language. |
+| **Categories** | The necessary category (always on) and up to nine optional ones, added, moved and removed in a list; each has a name and a description per language and an id the shop scripts check, e.g. `analytics`, `marketing`, `preferences`. A fresh install starts with analytics and marketing. |
+| **Look: layout** | Window in the centre (default; shows the categories at once and covers the page), bar at the bottom or window in a corner (both show the message with the buttons and leave the page usable; "Customise" opens the categories in the centre). |
+| **Look: place of the corner window** | For the window in a corner, per screen width (the widths of M4P Core, or phone, tablet and computer without it): bottom left (default) or bottom right, and the distances from the bottom and from the side, set on a sketch of the page. The window is at most 400 px wide and keeps the side distance on both sides of a narrow screen. |
+| **Consent valid for** | 365 days by default (1–730); after that the window asks again. |
+
+The page opens with the module state: how many consent categories the window shows, whether every language has a
+policy link, and the layout of the window.
 
 ## Reading the consent from your script
 
